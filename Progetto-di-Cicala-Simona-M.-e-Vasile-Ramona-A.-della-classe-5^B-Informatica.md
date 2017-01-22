@@ -1,5 +1,3 @@
-### Welcome to the Java-Sockets wiki!
-
 A cura di:
 * Cicala Simona M.
 * Vasile Ramona A.
