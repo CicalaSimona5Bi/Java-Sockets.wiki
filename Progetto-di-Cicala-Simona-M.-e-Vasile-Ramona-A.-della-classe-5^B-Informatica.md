@@ -1,7 +1,7 @@
 ### Welcome to the Java-Sockets wiki!
 
-** 1. Cicala Simona M.**
-** 2. Vasile Ramona A.**
+** 1. Cicala Simona M. **
+** 2. Vasile Ramona A. **
 
 Nella seguente pagina, verranno fornite le informazioni dettagliate dei diversi argomenti affrontati.
 
